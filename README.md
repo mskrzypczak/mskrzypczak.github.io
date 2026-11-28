@@ -11,7 +11,7 @@ games.
 ├── index.html     # the page
 ├── style.css      # the style of the page and of the pages of the projects
 ├── fonts/         # Fira Sans and Fira Mono, and their license OFL.txt
-└── mu_sign.png    # the sign of least-fixpoint games
+└── mu_icon.png    # the icon of least-fixpoint games
 ```
 
 The page is published by GitHub Pages from the branch `main` (**Settings → Pages**: “Deploy from a
