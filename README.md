@@ -1,8 +1,7 @@
 # mskrzypczak.github.io
 
-The page of Michał Skrzypczak on GitHub: https://mskrzypczak.github.io/, with the projects
-UWthesis, BeamerikZ and UWletterhead, the homepage at the University of Warsaw and least-fixpoint
-games.
+The page of Michał Skrzypczak on GitHub: https://mskrzypczak.github.io/, with the list of the
+projects, the homepage at the University of Warsaw and least-fixpoint games.
 
 ## Files
 
@@ -45,3 +44,11 @@ cut to the Latin letters (with the Polish ones) by [fontTools](https://github.co
 pyftsubset FiraSans-Regular.ttf --unicodes="U+0000-017F,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212" \
     --no-hinting --flavor=woff2 --output-file=fonts/FiraSans-Regular.woff2
 ```
+
+## The other projects
+
+The list on this page is the only list of the projects:
+https://www.mimuw.edu.pl/~mskrzypczak/projects/ redirects here. The older projects (from FoToPo to
+KCE) keep their pages there, in `projects/<name>/`, together with the logos shown on this page
+(also those of Fractalizer and the Person to Number Converter, which run at
+https://mskrzypczak.mimuw.edu.pl/). The games BiNA and Bowtrix are on https://leastfixpoint.games/.
