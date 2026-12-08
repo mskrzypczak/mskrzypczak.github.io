@@ -25,7 +25,9 @@ h1 a { text-decoration-color: rgb(255 255 255 / .45); text-decoration-thickness:
 header p { max-width: 37.5rem; margin: 0; font-size: 1.2rem; line-height: 1.5; color: rgb(255 255 255 / .84); }
 header nav { display: flex; flex-wrap: wrap; gap: .6em; margin-top: 1.6rem; }
 header nav a { padding: .5rem 1.1em; border: 1px solid rgb(255 255 255 / .5); border-radius: 6px;
-               font-weight: 600; text-decoration: none; }
+               font-weight: 600; text-decoration: none; transition: .15s; }
+/* The buttons react to the mouse; the first one stays white, as its rule comes later */
+@media (hover: hover) { header nav a:hover { background: rgb(255 255 255 / .15); border-color: #fff; transform: scale(1.06); } }
 header nav a:first-child { background: #fff; border-color: #fff; color: var(--accent); }
 header nav a:has(+ .games) { margin-right: auto; }  /* the games go to the right, or to the left of their own line */
 header nav .games { display: flex; align-items: center; gap: .75em; padding: 0 1.1em 0 0; overflow: hidden; }
@@ -53,7 +55,15 @@ li::marker { color: var(--accent); }
 .list a:first-of-type { font-weight: 600; }
 .projects li { display: flex; align-items: center; gap: 1rem; }
 .projects .logo { flex: none; border: 1px solid var(--line); }
-.projects p { margin: 0; }
+.projects p { flex: 1; margin: 0; }
+.projects small { white-space: nowrap; }
+/* On a wide screen the projects are larger, with the years on the right */
+@media (min-width: 50rem) {
+  .projects { font-size: 1.1em; }
+  .projects li { gap: 1.25rem; padding-block: .7rem; }
+  .projects .logo { width: 72px; height: 72px; }
+  .projects small { float: right; font-size: 1em; }  /* in the size of the name, to share its baseline */
+}
 small { color: var(--muted); }
 code, pre { font-family: "Fira Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 code { font-size: .9em; font-weight: 400; padding: .1em .35em; border-radius: 4px; background: var(--tint); }
