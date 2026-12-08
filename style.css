@@ -1,6 +1,6 @@
 /* The style of mskrzypczak.github.io and of the pages of the projects: a band in the colour of
-   the page (--accent, set by each page) with the logo, the title, the buttons and the pictures of
-   the output, followed by sections separated by lines */
+   the page (--accent, set by each page) with the logo, the title, the buttons and, on the pages of
+   the projects, the pictures of the output, followed by sections separated by lines */
 
 @font-face { font-family: "Fira Sans"; font-weight: 400; font-display: swap; src: url("fonts/FiraSans-Regular.woff2") format("woff2"); }
 @font-face { font-family: "Fira Sans"; font-weight: 400; font-style: italic; font-display: swap; src: url("fonts/FiraSans-Italic.woff2") format("woff2"); }
@@ -16,8 +16,9 @@ body { margin: 0; color: var(--fg); background: var(--bg);
        font: 17px/1.6 "Fira Sans", system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, sans-serif; }
 body > * { width: min(48rem, 100% - 2rem); margin: 0 auto; }
 
-header { width: auto; padding: 3rem max(1rem, 50% - 24rem) 0; color: #fff;
-         background: linear-gradient(var(--accent) calc(100% - min(4.5rem, 9vw)), transparent 0); }
+header { width: auto; padding: 3rem max(1rem, 50% - 24rem) 2.5rem; color: #fff; background: var(--accent); }
+header:has(.pages) { padding-bottom: 0;
+                     background: linear-gradient(var(--accent) calc(100% - min(4.5rem, 9vw)), transparent 0); }
 header a { color: inherit; }
 h1 { font-size: 2.7rem; line-height: 1.15; font-weight: 600; margin: 1.3rem 0 .875rem; }
 h1 a { text-decoration-color: rgb(255 255 255 / .45); text-decoration-thickness: 2px; }
@@ -26,6 +27,9 @@ header nav { display: flex; flex-wrap: wrap; gap: .6em; margin-top: 1.6rem; }
 header nav a { padding: .5rem 1.1em; border: 1px solid rgb(255 255 255 / .5); border-radius: 6px;
                font-weight: 600; text-decoration: none; }
 header nav a:first-child { background: #fff; border-color: #fff; color: var(--accent); }
+header nav a:has(+ .games) { margin-right: auto; }  /* the games go to the right, or to the left of their own line */
+header nav .games { display: flex; align-items: center; gap: .75em; padding: 0 1.1em 0 0; overflow: hidden; }
+header nav .games img { width: auto; height: calc(1.6em + 1rem); }  /* as high as the inside of a button */
 .logo { display: block; width: 56px; height: 56px; border-radius: 8px; background: #fff; object-fit: contain; }
 .pages { display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; gap: 1.125rem; margin-top: 2.5rem; }
 .pages img { display: block; width: 100%; height: auto; background: #fff;

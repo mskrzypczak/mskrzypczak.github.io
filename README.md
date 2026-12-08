@@ -35,7 +35,7 @@ and icon:
 The colours are `#8b1e3f` (BeamerikZ), `#3a3a3a` (UWthesis), `#00447c` (UWletterhead) and
 `#1b5e5a` (this page, the default of `style.css`). The icons (`favicon.png`, 64×64) are the
 letters B, T, L and M in white Fira Sans SemiBold on a rounded square in these colours. In turn,
-this page shows the logos and the pictures of the output published by the projects.
+this page shows the logos published by the projects.
 
 The fonts are Fira Sans 4.203 and Fira Mono 3.206 from [google/fonts](https://github.com/google/fonts/tree/main/ofl),
 cut to the Latin letters (with the Polish ones) by [fontTools](https://github.com/fonttools/fonttools):
